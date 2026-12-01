@@ -16,5 +16,8 @@ export const CONFIG = {
     REGISTER: "/auth/register",
     POSITIONS: "/positions",
     DEPARTMENTS: "/departments",
+    DOCTORS: "/doctors",
+    PATIENTS: "/patients",
+    APPOINTMENTS: "/appointments",
   },
 } as const;
